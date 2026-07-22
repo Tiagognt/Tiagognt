@@ -16,7 +16,7 @@ I am currently in my second year at 🐊️ ENSTA Paris 🐊️and looking for a
 - 👨🏻‍💻 &nbsp; Most of my personal and academic projects are available on [GitHub](https://github.com/Tiagognt?tab=repositories).
 - 🎚️ &nbsp; I am a DJ in my free time (for parties and weddings).
 - 📫 &nbsp; Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/tiago-genet/)
-- 📝 &nbsp; Checkout my [resume](https://drive.google.com/file/d/1e33vJIneM2f7E9TTgmKjFyRwjiQf_Glx/view?usp=drive_link)
+- 📝 &nbsp; Checkout my [resume](https://drive.google.com/file/d/1cGCJ70J4oBLBPrFs5VYxvfZmuFIkG-yG/view?usp=drive_link)
 - 🧘‍♂️️ &nbsp; When I have free time, I listen to music, do sports, and browse the internet to learn new things.
 <br>
 
